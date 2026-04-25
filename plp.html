@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Instrument+Sans:wght@400;500&display=swap"
+        rel="stylesheet">
+    <title>store</title>
+    <link rel="stylesheet" href="plp.css">
+</head>
+
+<body>
+
+    <header class="plpHeader">
+        <a href="#" class="plpLogo">STORE</a>
+        <nav class="plpHeaderRight">
+            <span class="plpHeaderTagline">Objects worth keeping</span>
+            <button class="plpCartToggle" aria-label="Open cart">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="plpBadge" aria-live="polite" aria-atomic="true">hello</span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="plpPageWrap">
+        <div class="plpSidebar">
+            <div class="plpSidebarInner">
+                <h1 class="plpPageTitle">
+                    All<br><em>Products</em>
+                </h1>
+                <p class="plpCount" data-product-count>
+                </p>
+                <div class="plpDivider"> </div>
+                <p class="plpSideNote">Free Shipping on orders over ₹5000. Returns accepted within 7 days.</p>
+            </div>
+        </div>
+        <main class="plpGridWrap">
+            <div data-grid-mount>
+            </div>
+        </main>
+    </div>
+
+
+    <div data-drawer-mount></div>
+
+    <script src="plp.js"></script>
+    <script>
+        window.shopifyLiquidValuesPLP = [
+            {
+                id: "p1",
+                title: "Lumen Ceramic Mug",
+                price: 4200,
+                comparePrice: 5200,
+                category: "Drinkware",
+                gradient: "linear-gradient(135deg, #d7c7b8, #a89f94)",
+                variants: [
+                    { id: "v1", title: "Sand", price: 4200 },
+                    { id: "v2", title: "Charcoal", price: 4200 }
+                ]
+            },
+            {
+                id: "p2",
+                title: "Harbor Tumbler",
+                price: 2800,
+                comparePrice: null,
+                category: "Drinkware",
+                gradient: "linear-gradient(135deg, #c2d4dd, #8fa3ad)",
+                variants: [
+                    { id: "v3", title: "Ocean", price: 2800 },
+                    { id: "v4", title: "Mist", price: 2800 }
+                ]
+            },
+            {
+                id: "p3",
+                title: "Slate Desk Tray",
+                price: 3600,
+                comparePrice: null,
+                category: "Accessories",
+                gradient: "linear-gradient(135deg, #2f2f2f, #555)",
+                variants: [
+                    { id: "v5", title: "Small", price: 3600 },
+                    { id: "v6", title: "Large", price: 4600 }
+                ]
+            },
+            {
+                id: "p4",
+                title: "Echo Wall Clock",
+                price: 5200,
+                comparePrice: 6200,
+                category: "Home Decor",
+                gradient: "linear-gradient(135deg, #f5e1c3, #d9b382)",
+                variants: [
+                    { id: "v7", title: "White", price: 5200 },
+                    { id: "v8", title: "Black", price: 5200 }
+                ]
+            },
+            {
+                id: "p5",
+                title: "Terra Planter",
+                price: 4800,
+                comparePrice: null,
+                category: "Garden",
+                gradient: "linear-gradient(135deg, #e0c68b, #a67c00)",
+                variants: [
+                    { id: "v9", title: "Small", price: 4800 },
+                    { id: "v10", title: "Medium", price: 5800 },
+                    { id: "v11", title: "Large", price: 6800 }
+                ]
+            },
+            {
+                id: "p6",
+                title: "Nova Floor Lamp",
+                price: 7500,
+                comparePrice: 9000,
+                category: "Lighting",
+                gradient: "linear-gradient(135deg, #f0e4d7, #c9b89a)",
+                variants: [
+                    { id: "v12", title: "Brass", price: 7500 },
+                    { id: "v13", title: "Matte Black", price: 7500 }
+                ]
+            },
+            {
+                id: "p7",
+                title: "Aura Throw Blanket",
+                price: 3200,
+                comparePrice: null,
+                category: "Textiles",
+                gradient: "linear-gradient(135deg, #d8b4a6, #a86f5c)",
+                variants: [
+                    { id: "v14", title: "Blush", price: 3200 },
+                    { id: "v15", title: "Sage", price: 3200 },
+                    { id: "v16", title: "Stone", price: 3200 }
+                ]
+            },
+            {
+                id: "p8",
+                title: "Cove Bath Towel Set",
+                price: 4500,
+                comparePrice: null,
+                category: "Bath",
+                gradient: "linear-gradient(135deg, #b0d9d9, #6e9e9e)",
+                variants: [
+                    { id: "v17", title: "Aqua", price: 4500 },
+                    { id: "v18", title: "Slate", price: 4500 }
+                ]
+            },
+            {
+                id: "p9",
+                title: "Ember Scented Candle",
+                price: 1800,
+                comparePrice: null,
+                category: "Home Fragrance",
+                gradient: "linear-gradient(135deg, #f5c6a5, #d98c5c)",
+                variants: [
+                    { id: "v19", title: "Warm Spice", price: 1800 },
+                    { id: "v20", title: "Citrus Grove", price: 1800 },
+                    { id: "v21", title: "Lavender Fields", price: 1800 }
+                ]
+            },
+            {
+                id: "p10",
+                title: "Horizon Wall Art",
+                price: 6200,
+                comparePrice: 7500,
+                category: "Art",
+                gradient: "linear-gradient(135deg, #c9d6ff, #e2e2e2)",
+                variants: [
+                    { id: "v22", title: "Sunset", price: 6200 },
+                    { id: "v23", title: "Mountain", price: 6200 },
+                    { id: "v24", title: "Ocean", price: 6200 }
+                ]
+            }
+        ];
+    </script>
+
+</body>
+
+</html>
